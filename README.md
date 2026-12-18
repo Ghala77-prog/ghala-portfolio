@@ -1,61 +1,74 @@
-# 💼 Ghala Alharbi Portfolio
 
-Welcome to my personal portfolio website.
+# Ghala Alharbi — Portfolio
 
-This portfolio showcases my background as a **Data Science Graduate**, highlighting my technical projects, skills, certifications, and professional journey. It serves as a central place to explore my work, GitHub repositories, and contact information.
+**Computer Science & Engineering | Data Science**
 
----
+A personal portfolio showcasing my work across artificial intelligence, data science, and software development.
 
-## 🌟 About
-
-This portfolio was developed to present my projects and experience in a clean, responsive, and user-friendly interface. It includes detailed information about my featured projects, technical skills, education, and ways to connect with me.
+**[Explore My Portfolio](https://ghala77-prog.github.io/ghala-portfolio/)**
 
 ---
 
-## 🚀 Features
+## About
 
-- Responsive and modern user interface
-- Professional project showcase
-- Technical skills section
-- Education and certifications
-- Contact information
-- Direct links to GitHub repositories
-- Optimized for desktop and mobile devices
+I'm a Computer Science & Engineering graduate specializing in Data Science, interested in developing intelligent, practical solutions through technology.
 
----
+My work spans machine learning, data analytics, database development, and web applications.
 
-## 🛠 Technologies Used
+## Selected Projects
 
-- HTML5
-- CSS3
-- JavaScript
+### 01 — LINKDROP
+**File Sharing | Python · FastAPI · Web · Windows**
 
----
+A QR-based file-sharing application designed to simplify file transfers across devices.
 
-## 📂 Featured Projects
+[Live Demo](https://linkdrop-uzab.onrender.com) · [GitHub](https://github.com/Ghala77-prog/LINKDROP)
 
-### 🏥 AI Clinical Decision Support System
-An AI-powered healthcare platform for ICU patient monitoring and clinical decision support using Machine Learning and Streamlit.
+### 02 — Clinical Decision Support
+**AI & Data Science | Python · Scikit-learn · Prophet · Streamlit**
 
-### 📅 Smart Meeting Management System
-A web-based meeting management system built with ASP.NET MVC for scheduling meetings, managing employees, and tracking participants.
+An AI-powered patient monitoring system featuring risk prediction, forecasting, and interactive clinical dashboards.
 
-### ✅ Task Manager System
-A task management application designed to organize daily tasks, improve productivity, and simplify project tracking.
+[GitHub](https://github.com/Ghala77-prog/AI-Clinical-Decision-Support-System)
 
----
+### 03 — Smart Meetings System
+**Web Development | ASP.NET MVC · C# · SQL Server**
 
-## 📸 Portfolio Preview
+A centralized web application for managing meetings, employees, and participants.
 
-![Portfolio Preview](images/portfolio-preview.png)
+[GitHub](https://github.com/Ghala77-prog/Smart-Meeting-Management-System)
 
----
+### 04 — Task Manager System
+**Web Development | ASP.NET Core MVC · C# · SQL Server**
 
-## 📬 Contact
+A task management application for organizing tasks, tracking progress, and managing priorities.
 
-- **GitHub:** https://github.com/Ghala77-prog
-- **LinkedIn:** https://www.linkedin.com/in/ghala-alharbi1/
+[GitHub](https://github.com/Ghala77-prog/Task-Management-System)
 
 ---
 
-⭐ If you like this portfolio, feel free to star the repository.
+## Technologies
+
+**Programming:** Python, SQL, C#
+
+**AI & Data:** Scikit-learn, Pandas, Prophet, PySpark, Power BI, Tableau
+
+**Development:** FastAPI, ASP.NET MVC, ASP.NET Core, HTML, CSS, JavaScript
+
+**Databases & Tools:** SQL Server, PostgreSQL, Git, GitHub
+
+## Experience
+
+**Information Systems & Database Development Trainee**
+
+King Fahad Medical City — Riyadh, Saudi Arabia
+
+June – December 2025
+
+## Connect
+
+[Portfolio](https://ghala77-prog.github.io/ghala-portfolio/) · [LinkedIn](https://www.linkedin.com/in/ghala-alharbi1/) · [GitHub](https://github.com/Ghala77-prog)
+
+---
+
+*Building ideas into real-world applications.*
