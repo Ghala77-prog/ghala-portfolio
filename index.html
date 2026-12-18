@@ -1,263 +1,477 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ghala | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241e1b">
+  <meta name="description" content="Ghala Alharbi — Computer Science & Engineering graduate specializing in Data Science, AI and software development.">
 
-    <link rel="stylesheet" href="style.css">
+  <title>Ghala Alharbi | Portfolio</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
+
 <body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Ghala Alharbi home">
+        G<span class="brand-dot">.</span>
+      </a>
 
-<nav>
-    <h2></h2>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-controls="nav-links"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
 
-    <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
+      <div class="nav-right" id="nav-links">
+        <ul class="nav-links">
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+          <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+          <li><a href="#experience" data-i18n="navExperience">Experience</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
 
-        <li>
-            <a href="Ghala_Alharbi_Resume.pdf" target="_blank">Resume</a>
-        </li>
+        <div class="nav-actions">
+          <a
+            class="resume-link"
+            href="Ghala_Alharbi_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="navResume">Resume ↗</a>
 
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
+          <button
+            class="language-toggle"
+            id="language-toggle"
+            type="button"
+            aria-label="Switch to Arabic">العربية</button>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-<section class="hero" id="home">
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="heroEyebrow">PORTFOLIO / 2026</span>
+          </div>
 
-    <div class="hero-text">
+          <h1 class="hero-name">
+            <span data-i18n="heroName">Ghala Alharbi</span><span class="accent-dot">.</span>
+          </h1>
 
-        <p class="hero-subtitle">
-            DATA • AI • BUSINESS INTELLIGENCE
+          <h2 data-i18n="heroRole">
+            Computer Science &amp; Engineering Graduate
+          </h2>
+          
+        <p data-i18n="heroDescription">
+             Working across artificial intelligence, data analytics,
+            and software development, with a focus on practical
+            applications and real-world projects.
         </p>
 
-        <h1>
-            Ghala <span>Alharbi</span>
-        </h1>
 
-        <h3>Data Analytics • Data Engineering • AI</h3>
+          <div class="hero-actions">
+            <a href="#projects" class="button button-primary">
+              <span data-i18n="viewProjects">Explore My Work</span>
+              <span aria-hidden="true">↗</span>
+            </a>
 
-        <p>
-            Transforming data into meaningful insights through Data Analytics,
-Data Engineering, Machine Learning, and Artificial Intelligence.
-        </p>
-
-        <div class="hero-buttons">
-    <a href="#projects" class="btn">
-        Explore My Projects
-    </a>
-
-</div>
-
-</section>
-<section class="about" id="about">
-
-    <div class="about-text">
-
-        <h2>About Me</h2>
-
-        <p>
-    As a Data Science graduate, I'm passionate about transforming data into meaningful insights and developing data-driven solutions. My interests include Data Analytics,
-    Data Engineering, Machine Learning, Artificial Intelligence, and Business Intelligence.
-</p>
-
-        <p>
-            I enjoy working with data throughout its journey—from preparation and
-            analysis to visualization and predictive modeling. I continuously improve
-            my technical skills by building practical projects and exploring modern
-            technologies that transform data into valuable insights.
-        </p>
-
-    </div>
-
-</section>
-<section class="skills" id="skills">
-
-<h2>My Skills</h2>
-
-<div class="skills-container">
-
-<div class="skill-card">
-<h3>Python</h3>
-<p>Data Analysis, Machine Learning & Automation</p>
-</div>
-
-<div class="skill-card">
-<h3>SQL</h3>
-<p>Database Design, Query Optimization & Data Management</p>
-</div>
-
-<div class="skill-card">
-<h3>Tableau</h3>
-<p>Data Visualization & Interactive Dashboards</p>
-</div>
-
-<div class="skill-card">
-<h3>Data Analysis</h3>
-<p>Data Cleaning, Exploration & Insights</p>
-</div>
-
-<div class="skill-card">
-<h3>Data Visualization</h3>
-<p>Creating Clear & Insightful Visual Reports</p>
-</div>
-
-<div class="skill-card">
-<h3>Data Engineering</h3>
-<p>ETL Processes & Data Preparation</p>
-</div>
-
-</div>
-
-</section>
-<section class="projects" id="projects">
-
-    <h2>Projects</h2>
-
-    <div class="projects-container">
-
-        <!-- Project 1 -->
-        <div class="project-card">
-
-<img src="images/clinical-system.png" alt="Clinical Decision Support">
-            <div class="project-info">
-
-                <h3>AI-Powered Clinical Decision
-Support & Patient Monitoring</h3>
-
-               <ul class="project-list">
-    <li>Developed an AI-powered system for ICU patient monitoring and clinical decision support.</li>
-
-    <li>Built machine learning models to predict patient risk levels from clinical data.</li>
-
-    <li>Applied Prophet forecasting to estimate hospital admissions and resource demand.</li>
-
-    <li>Designed interactive dashboards to visualize patient status and hospital KPIs.</li>
-</ul>
-
-    <p class="tech">
-    <strong>Technologies:</strong>
-    Python • Pandas • Scikit-learn • Prophet • Streamlit • Matplotlib
-</p>
-
-                <a href="https://github.com/Ghala77-prog/AI-Clinical-Decision-Support-System" target="_blank">
-    <i class="fab fa-github"></i> View on GitHub
-</a>
-
-            </div>
-
+            <a
+              href="Ghala_Alharbi_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-secondary">
+              <span data-i18n="viewResume">View Resume</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
 
-        <!-- Project 2 -->
-        <div class="project-card">
+        <div class="hero-footer reveal">
+        
+          <a href="#about">
+            <span data-i18n="scrollExplore">SCROLL TO EXPLORE</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-            <img src="images/smart-meetings.png" alt="Smart Meetings">
-            <div class="project-info">
-
-                <h3>Smart Meetings System</h3>
-
-                <ul class="project-list">
-    <li>Developed a web-based meeting management system using ASP.NET MVC.</li>
-
-    <li>Implemented meeting scheduling, participant management, and secure data storage.</li>
-
-    <li>Designed a SQL Server database to manage meeting information efficiently.</li>
-
-    <li>Created an intuitive interface to simplify meeting organization.</li>
-</ul>
-
-<p class="tech">
-    <strong>Technologies:</strong>
-    ASP.NET MVC • C# • SQL Server
-</p>
-
-              <a href="https://github.com/Ghala77-prog/Smart-Meeting-Management-System" target="_blank">
-    <i class="fab fa-github"></i> View on GitHub
-</a>
-
-            </div>
-
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container section-grid">
+        <div class="section-side reveal">
+          <span class="section-index">01 /</span>
+          <h2 data-i18n="aboutTitle">About Me</h2>
         </div>
 
-        <!-- Project 3 -->
-        <div class="project-card">
+        
+<div class="about-content reveal">
+  <p class="about-lead" data-i18n="aboutLead">
+    From ideas to real-world solutions.
+  </p>
 
-           <img src="images/task-manager-new.png" alt="Task Manager">
-            <div class="project-info">
+  <p data-i18n="aboutP1">
+    Combining data, technology, and creative thinking to build
+    practical applications, explore new possibilities,
+    and solve real-world problems.
+  </p>
+</div>
 
-                <h3>Task Manager System</h3>
+      </div>
+    </section>
 
-                <ul class="project-list">
-    <li>Built a web application for managing and tracking daily tasks.</li>
-
-    <li>Implemented CRUD operations for creating, updating, and organizing tasks.</li>
-
-    <li>Designed a relational database to securely store task information.</li>
-
-    <li>Developed a clean interface to improve productivity and task management.</li>
-</ul>
-
-<p class="tech">
-    <strong>Technologies:</strong>
-    ASP.NET Core MVC • C# • SQL Server
-</p>
-
-                <a href="https://github.com/Ghala77-prog/Task-Management-System" target="_blank">
-    <i class="fab fa-github"></i> View on GitHub
-</a>
-
-            </div>
-
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-index">02 /</span>
+            <h2 data-i18n="skillsTitle">Skills & Expertise</h2>
+          </div>
+          <p class="section-aside" data-i18n="skillsAside">
+            Technologies and disciplines I work with.
+          </p>
         </div>
 
-    </div>
+        <div class="skills-list">
+          <article class="skill-row reveal">
+            <span class="skill-index">01</span>
+            <h3 data-i18n="skillProgrammingTitle">
+              Programming & Databases
+            </h3>
+            <p>Python · SQL · C# · SQL Server</p>
+          </article>
 
-    <!-- Coming Soon -->
-    <div class="coming-soon">
+          <article class="skill-row reveal">
+            <span class="skill-index">02</span>
+            <h3 data-i18n="skillAITitle">
+              AI & Machine Learning
+            </h3>
+            <p>Scikit-learn · Prophet · Predictive Modeling</p>
+          </article>
 
-        <h3> New Projects in Progress</h3>
+          <article class="skill-row reveal">
+            <span class="skill-index">03</span>
+            <h3 data-i18n="skillAnalyticsTitle">
+              Data Analytics & BI
+            </h3>
+            <p>Pandas · Power BI · Tableau · Data Visualization</p>
+          </article>
 
-        <p>
-            <br><br>
-            <strong>Always learning. Always building.</strong>
-        </p>
+          <article class="skill-row reveal">
+            <span class="skill-index">04</span>
+            <h3 data-i18n="skillEngineeringTitle">
+              Data Engineering
+            </h3>
+            <p>PySpark · ETL · Data Preparation</p>
+          </article>
 
-    </div>
+          <article class="skill-row reveal">
+            <span class="skill-index">05</span>
+            <h3 data-i18n="skillSoftwareTitle">
+              Software Development
+            </h3>
+            <p>ASP.NET MVC · ASP.NET Core · FastAPI · Git</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-</section>
-<section class="contact" id="contact">
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-heading projects-heading reveal">
+          <div>
+            <span class="section-index">03 /</span>
+            <h2 data-i18n="projectsTitle">Selected Work</h2>
+          </div>
+          <p class="section-aside">2025 — 2026 / 04 PROJECTS</p>
+        </div>
 
-    <h2>Contact Me</h2>
+        <div class="projects-list">
 
-    <div class="contact-container">
+          <!-- LINKDROP -->
+          <article class="project-card reveal">
+            <div class="project-copy">
+              <span class="project-category" data-i18n="linkdropCategory">
+                01 / SOFTWARE DEVELOPMENT
+              </span>
 
-        <a href="mailto:Ghala.alharbi7@gmail.com" class="contact-card">
-            <i class="fas fa-envelope"></i>
-            <h3>Email</h3>
+              <h3 class="project-name">
+                <span>LINKDROP</span><span class="accent-dot">.</span>
+              </h3>
+
+              <p class="project-description" data-i18n="linkdropDescription">
+                A QR-based file-sharing application for web and Windows,
+                designed to make transferring files simple and accessible.
+              </p>
+
+              <div class="tech-list">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>Web</span>
+                <span>Windows</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://linkdrop-uzab.onrender.com"
+                   target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="liveDemo">Live Demo</span> ↗
+                </a>
+
+                <a href="https://github.com/Ghala77-prog/LINKDROP"
+                   target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+
+                <a href="https://github.com/Ghala77-prog/LINKDROP/releases/tag/v1.0.0"
+                   target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="windowsApp">Windows App</span> ↗
+                </a>
+              </div>
+            </div>
+
             
-        </a>
+<div class="project-visual image-visual linkdrop-preview">
+  <img
+    src="images/linkdrop.png"
+    alt="LINKDROP file sharing application interface"
+    loading="lazy"
+  >
+  <span class="visual-label">WEB / WINDOWS</span>
+</div>
 
-        <a href="https://github.com/Ghala77-prog" target="_blank" class="contact-card">
-            <i class="fab fa-github"></i>
-            <h3>GitHub</h3>
-           
-        </a>
+            </article>
+          <!-- CLINICAL -->
+          <article class="project-card reveal">
+            <div class="project-copy">
+              <span class="project-category" data-i18n="clinicalCategory">
+                02 / AI & DATA SCIENCE
+              </span>
 
-        <a href="https://www.linkedin.com/in/ghala-alharbi1/" target="_blank" class="contact-card">
-            <i class="fab fa-linkedin"></i>
-            <h3>LinkedIn</h3>
-            <p></p>
-        </a>
+              <h3>Clinical Decision Support</h3>
 
+              <p class="project-description" data-i18n="clinicalDescription">
+                An AI-powered patient monitoring system combining risk
+                prediction, forecasting and interactive clinical dashboards.
+              </p>
+
+              <div class="tech-list">
+                <span>Python</span>
+                <span>Scikit-learn</span>
+                <span>Prophet</span>
+                <span>Streamlit</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/Ghala77-prog/AI-Clinical-Decision-Support-System"
+                   target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="project-visual image-visual">
+              <img
+                src="images/clinical-system.png"
+                alt="Clinical Decision Support dashboard"
+                loading="lazy">
+              <span class="visual-label">AI / HEALTHCARE</span>
+            </div>
+          </article>
+
+          <!-- SMART MEETINGS -->
+          <article class="project-card reveal">
+            <div class="project-copy">
+              <span class="project-category" data-i18n="meetingsCategory">
+                03 / WEB DEVELOPMENT
+              </span>
+
+              <h3>Smart Meetings System</h3>
+
+              <p class="project-description" data-i18n="meetingsDescription">
+                A meeting management application for organizing schedules,
+                employees and participants through a centralized system.
+              </p>
+
+              <div class="tech-list">
+                <span>ASP.NET MVC</span>
+                <span>C#</span>
+                <span>SQL Server</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/Ghala77-prog/Smart-Meeting-Management-System"
+                   target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="project-visual image-visual">
+              <img
+                src="images/smart-meetings.png"
+                alt="Smart Meetings dashboard"
+                loading="lazy">
+              <span class="visual-label">WEB APPLICATION</span>
+            </div>
+          </article>
+
+          <!-- TASK MANAGER -->
+          <article class="project-card reveal">
+            <div class="project-copy">
+              <span class="project-category" data-i18n="taskCategory">
+                04 / WEB DEVELOPMENT
+              </span>
+
+              <h3>Task Manager System</h3>
+
+              <p class="project-description" data-i18n="taskDescription">
+                A web application for creating, organizing and tracking
+                tasks with status and priority management.
+              </p>
+
+              <div class="tech-list">
+                <span>ASP.NET Core MVC</span>
+                <span>C#</span>
+                <span>SQL Server</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/Ghala77-prog/Task-Management-System"
+                   target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="project-visual image-visual">
+              <img
+                src="images/task-manager-new.png"
+                alt="Task Manager dashboard"
+                loading="lazy">
+              <span class="visual-label">WEB APPLICATION</span>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="coming-soon reveal">
+          <span class="coming-icon" aria-hidden="true">✳</span>
+          <div>
+            <h3 data-i18n="comingTitle">
+              New Projects in Progress
+            </h3>
+            <p data-i18n="comingDescription">
+  Always learning. Always building.
+</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience" id="experience">
+      <div class="container section-grid">
+        <div class="section-side reveal">
+          <span class="section-index">04 /</span>
+          <h2 data-i18n="experienceTitle">Experience</h2>
+        </div>
+
+        <div class="experience-content reveal">
+          <div class="experience-topline">
+            <span data-i18n="experiencePeriod">JUN — DEC 2025</span>
+            <span data-i18n="experienceType">COOPERATIVE TRAINING</span>
+          </div>
+
+          <h3 data-i18n="experienceRole">
+            Information Systems & Database Development Trainee
+          </h3>
+
+          <p class="experience-company" data-i18n="experienceCompany">
+            King Fahad Medical City · Riyadh
+          </p>
+
+          <p data-i18n="experienceDescription">
+            Worked on SQL Server database development and built web
+            applications using ASP.NET MVC and ASP.NET Core.
+            Gained hands-on experience in CRUD operations,
+            application testing and debugging.
+          </p>
+
+          <div class="experience-note">
+            <span class="experience-note-icon" aria-hidden="true">✳</span>
+            <span data-i18n="experienceRecommendation">
+              Received a professional letter of recommendation upon
+              completing the cooperative training program.
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-intro reveal">
+          <span class="section-index">05 /</span>
+          <h2 data-i18n="contactTitle">Let's Connect.</h2>
+          
+          <p data-i18n="contactDescription">
+              Open to professional opportunities, collaborations,
+              and new ideas.
+         </p>
+        </div>
+
+        <div class="contact-links reveal">
+          <a href="mailto:Ghala.alharbi7@gmail.com">
+            <span>Email</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="https://github.com/Ghala77-prog"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span>GitHub</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/ghala-alharbi1/"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Ghala Alharbi</span>
+      <a href="#home" aria-label="Back to top">↑</a>
     </div>
-
-</section>
-<footer>
-   <p>Thanks for visiting my portfolio!</p>
-</footer>
+  </footer>
+</body>
+</html>
