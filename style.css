@@ -1443,4 +1443,26 @@ html[dir="rtl"] .project-card .project-visual > .visual-label {
         letter-spacing: -0.5px;
     }
 }
+/* EDUCATION */
+.education-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
 
+.education-content h3 {
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+
+.education-content p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.education-content p:last-child {
+  opacity: 0.65;
+  font-size: 0.95rem;
+}

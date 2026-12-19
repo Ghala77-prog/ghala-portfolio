@@ -44,6 +44,7 @@
         <ul class="nav-links">
           <li><a href="#home" data-i18n="navHome">Home</a></li>
           <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#education" data-i18n="navEducation">Education</a></li>
           <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
           <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
           <li><a href="#experience" data-i18n="navExperience">Experience</a></li>
@@ -83,14 +84,12 @@
           </h1>
 
           <h2 data-i18n="heroRole">
-            Computer Science &amp; Engineering Graduate
-          </h2>
+  Data Science &amp; AI
+</h2>
           
         <p data-i18n="heroDescription">
-             Working across artificial intelligence, data analytics,
-            and software development, with a focus on practical
-            applications and real-world projects.
-        </p>
+  Turning data into decisions.
+</p>
 
 
           <div class="hero-actions">
@@ -143,13 +142,38 @@
 
       </div>
     </section>
+    <!-- EDUCATION -->
+<section class="section education" id="education">
+  <div class="container section-grid">
+
+    <div class="section-side reveal">
+      <span class="section-index">02 /</span>
+      <h2 data-i18n="educationTitle">Education</h2>
+    </div>
+
+    <div class="education-content reveal">
+      <h3 data-i18n="educationDegree">
+        Bachelor of Science in Computer Science &amp; Engineering
+      </h3>
+
+      <p data-i18n="educationSpecialization">
+        Specialization in Data Science
+      </p>
+
+      <p data-i18n="educationUniversity">
+        University of Hafr Al Batin · 2026
+      </p>
+    </div>
+
+  </div>
+</section>
 
     <!-- SKILLS -->
     <section class="section skills" id="skills">
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <span class="section-index">02 /</span>
+            <span class="section-index">03 /</span>
             <h2 data-i18n="skillsTitle">Skills & Expertise</h2>
           </div>
           <p class="section-aside" data-i18n="skillsAside">
@@ -206,19 +230,57 @@
       <div class="container">
         <div class="section-heading projects-heading reveal">
           <div>
-            <span class="section-index">03 /</span>
+            <span class="section-index">04 /</span>
             <h2 data-i18n="projectsTitle">Selected Work</h2>
           </div>
           <p class="section-aside">2025 — 2026 / 04 PROJECTS</p>
         </div>
 
         <div class="projects-list">
+          <!-- CLINICAL -->
+          <article class="project-card reveal">
+            <div class="project-copy">
+              <span class="project-category" data-i18n="clinicalCategory">
+                01 / AI & DATA SCIENCE
+              </span>
+
+              <h3>Clinical Decision Support</h3>
+
+              <p class="project-description" data-i18n="clinicalDescription">
+  Developed a clinical decision support system using machine learning
+  to classify patient risk, Prophet to forecast patient trends,
+  and interactive Streamlit dashboards to visualize key indicators.
+</p>
+
+              <div class="tech-list">
+                <span>Python</span>
+                <span>Scikit-learn</span>
+                <span>Prophet</span>
+                <span>Streamlit</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/Ghala77-prog/AI-Clinical-Decision-Support-System"
+                   target="_blank" rel="noopener noreferrer">
+                  GitHub ↗︎︎︎
+                </a>
+              </div>
+            </div>
+
+            <div class="project-visual image-visual">
+              <img
+                src="images/clinical-system.png"
+                alt="Clinical Decision Support dashboard"
+                loading="lazy">
+              <span class="visual-label">AI / HEALTHCARE</span>
+            </div>
+          </article>
 
           <!-- LINKDROP -->
           <article class="project-card reveal">
             <div class="project-copy">
               <span class="project-category" data-i18n="linkdropCategory">
-                01 / SOFTWARE DEVELOPMENT
+                02/ SOFTWARE DEVELOPMENT
               </span>
 
               <h3 class="project-name">
@@ -226,9 +288,10 @@
               </h3>
 
               <p class="project-description" data-i18n="linkdropDescription">
-                A QR-based file-sharing application for web and Windows,
-                designed to make transferring files simple and accessible.
-              </p>
+  Built a cross-device file-sharing application with web and
+  Windows desktop versions, enabling simple file transfers
+  through a clean, user-friendly interface.
+</p>
 
               <div class="tech-list">
                 <span>Python</span>
@@ -266,43 +329,7 @@
 </div>
 
             </article>
-          <!-- CLINICAL -->
-          <article class="project-card reveal">
-            <div class="project-copy">
-              <span class="project-category" data-i18n="clinicalCategory">
-                02 / AI & DATA SCIENCE
-              </span>
-
-              <h3>Clinical Decision Support</h3>
-
-              <p class="project-description" data-i18n="clinicalDescription">
-                An AI-powered patient monitoring system combining risk
-                prediction, forecasting and interactive clinical dashboards.
-              </p>
-
-              <div class="tech-list">
-                <span>Python</span>
-                <span>Scikit-learn</span>
-                <span>Prophet</span>
-                <span>Streamlit</span>
-              </div>
-
-              <div class="project-links">
-                <a href="https://github.com/Ghala77-prog/AI-Clinical-Decision-Support-System"
-                   target="_blank" rel="noopener noreferrer">
-                  GitHub ↗︎︎︎
-                </a>
-              </div>
-            </div>
-
-            <div class="project-visual image-visual">
-              <img
-                src="images/clinical-system.png"
-                alt="Clinical Decision Support dashboard"
-                loading="lazy">
-              <span class="visual-label">AI / HEALTHCARE</span>
-            </div>
-          </article>
+          
 
           <!-- SMART MEETINGS -->
           <article class="project-card reveal">
@@ -314,9 +341,10 @@
               <h3>Smart Meetings System</h3>
 
               <p class="project-description" data-i18n="meetingsDescription">
-                A meeting management application for organizing schedules,
-                employees and participants through a centralized system.
-              </p>
+  Developed a web-based meeting management system using
+  ASP.NET MVC and SQL Server to organize meetings,
+  manage participants, and streamline scheduling.
+</p>
 
               <div class="tech-list">
                 <span>ASP.NET MVC</span>
@@ -350,11 +378,11 @@
 
               <h3>Task Manager System</h3>
 
-              <p class="project-description" data-i18n="taskDescription">
-                A web application for creating, organizing and tracking
-                tasks with status and priority management.
-              </p>
-
+             <p class="project-description" data-i18n="taskDescription">
+  Developed a task management web application using ASP.NET Core MVC
+  and Entity Framework Core to create and organize tasks,
+  track priorities and statuses, and manage deadlines.
+</p>
               <div class="tech-list">
                 <span>ASP.NET Core MVC</span>
                 <span>C#</span>
@@ -398,7 +426,7 @@
     <section class="section experience" id="experience">
       <div class="container section-grid">
         <div class="section-side reveal">
-          <span class="section-index">04 /</span>
+          <span class="section-index">05 /</span>
           <h2 data-i18n="experienceTitle">Experience</h2>
         </div>
 
@@ -438,7 +466,7 @@
     <section class="section contact" id="contact">
       <div class="container">
         <div class="contact-intro reveal">
-          <span class="section-index">05 /</span>
+          <span class="section-index">06/</span>
           <h2 data-i18n="contactTitle">Let's Connect.</h2>
           
           <p data-i18n="contactDescription">

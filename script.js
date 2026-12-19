@@ -5,6 +5,7 @@ const translations = {
   en: {
     navHome: "Home",
     navAbout: "About",
+    navEducation: "Education",
     navSkills: "Skills",
     navProjects: "Projects",
     navExperience: "Experience",
@@ -14,9 +15,9 @@ const translations = {
     heroEyebrow: "PORTFOLIO / 2026",
     heroName: "Ghala Alharbi",
     
-    heroRole: "Computer Science & Engineering | Data Science",  
+   heroRole: "Data Science & AI",  
    heroDescription:
-    "Working across artificial intelligence, data analytics, and software development, with a focus on practical applications and real-world projects.",
+  "Turning data into decisions.",
     viewProjects: "Explore My Work",
     viewResume: "View Resume",
     heroFooterLeft: "DATA SCIENCE · AI · DEVELOPMENT",
@@ -28,6 +29,10 @@ aboutLead: "From ideas to real-world solutions.",
 aboutP1:
   "Combining data, technology, and creative thinking to build practical applications, explore new possibilities, and solve real-world problems.",
 aboutP2: "",
+educationTitle: "Education",
+educationDegree: "Bachelor of Science in Computer Science & Engineering",
+educationSpecialization: "Specialization in Data Science",
+educationUniversity: "University of Hafr Al Batin · 2026",
 
     skillsTitle: "Skills & Expertise",
     skillsAside: "Technologies and disciplines I work with.",
@@ -40,22 +45,19 @@ aboutP2: "",
     projectsTitle: "Selected Work",
     linkdropCategory: "01 / SOFTWARE DEVELOPMENT",
     linkdropDescription:
-      "A QR-based file-sharing application for web and Windows, designed to make transferring files simple and accessible.",
+  "Built a cross-device file-sharing application with web and Windows desktop versions, enabling simple file transfers through a clean, user-friendly interface.",
     liveDemo: "Live Demo",
     windowsApp: "Windows App",
 
     clinicalCategory: "02 / AI & DATA SCIENCE",
     clinicalDescription:
-      "An AI-powered patient monitoring system combining risk prediction, forecasting and interactive clinical dashboards.",
-
+  "Developed a clinical decision support system using machine learning to classify patient risk, Prophet to forecast patient trends, and interactive Streamlit dashboards to visualize key indicators.",
     meetingsCategory: "03 / WEB DEVELOPMENT",
     meetingsDescription:
-      "A meeting management application for organizing schedules, employees and participants through a centralized system.",
-
+  "Developed a web-based meeting management system using ASP.NET MVC and SQL Server to organize meetings, manage participants, and streamline scheduling.",
     taskCategory: "04 / WEB DEVELOPMENT",
     taskDescription:
-      "A web application for creating, organizing and tracking tasks with status and priority management.",
-
+  "Developed a task management web application using ASP.NET Core MVC and Entity Framework Core to create and organize tasks, track priorities and statuses, and manage deadlines.",
     comingTitle: "New Projects in Progress",
     comingDescription: "Always learning. Always building.",
 
@@ -80,6 +82,7 @@ aboutP2: "",
   ar: {
     navHome: "الرئيسية",
     navAbout: "نبذة عني",
+    navEducation: "التعليم",
     navSkills: "المهارات",
     navProjects: "المشاريع",
     navExperience: "الخبرة",
@@ -88,9 +91,8 @@ aboutP2: "",
 
     heroEyebrow: "معرض الأعمال / ٢٠٢٦",
     heroName: "غلا الحربي",
-    heroRole: "علوم وهندسة الحاسب | علم البيانات",
-    heroDescription:
-  "العمل في مجالات الذكاء الاصطناعي وتحليل البيانات وتطوير البرمجيات، مع التركيز على التطبيقات العملية والمشاريع الواقعية.",
+    heroRole: "علم البيانات والذكاء الاصطناعي",
+    heroDescription: "تحويل البيانات إلى قرارات.",
 
     viewProjects: "استعرض أعمالي",
     viewResume: "السيرة الذاتية",
@@ -103,6 +105,10 @@ aboutLead: "من الأفكار إلى حلول واقعية.",
 aboutP1:
   "الجمع بين البيانات والتقنية والتفكير الإبداعي لتطوير تطبيقات عملية، واستكشاف إمكانيات جديدة، ومعالجة مشكلات من الواقع.",
 aboutP2: "",
+educationTitle: "التعليم",
+educationDegree: "بكالوريوس العلوم في علوم وهندسة الحاسب",
+educationSpecialization: "تخصص علم البيانات",
+educationUniversity: "جامعة حفر الباطن · 2026",
 
     skillsTitle: "المهارات والخبرات التقنية",
     skillsAside: "التقنيات والمجالات التي أعمل بها.",
@@ -113,24 +119,21 @@ aboutP2: "",
     skillSoftwareTitle: "تطوير البرمجيات",
 
     projectsTitle: "أعمال مختارة",
-    linkdropCategory: "01 / تطوير البرمجيات",
+    linkdropCategory: "02 / تطوير البرمجيات",
     linkdropDescription:
-      "تطبيق لمشاركة الملفات عبر رمز QR، يعمل على الويب وويندوز، ويهدف إلى تسهيل نقل الملفات.",
+  "طوّرت تطبيقًا لمشاركة الملفات بين الأجهزة، يتوفر بنسخة ويب ونسخة سطح مكتب لنظام Windows، ويتيح نقل الملفات بسهولة من خلال واجهة بسيطة وسهلة الاستخدام.",
     liveDemo: "تجربة الموقع",
     windowsApp: "تطبيق ويندوز",
 
-    clinicalCategory: "02 / الذكاء الاصطناعي وعلم البيانات",
-    clinicalDescription:
-      "نظام ذكي لمراقبة المرضى يجمع بين التنبؤ بالمخاطر والتوقعات المستقبلية ولوحات المعلومات الطبية التفاعلية.",
-
+    clinicalCategory: "01 / الذكاء الاصطناعي وعلم البيانات",
+  clinicalDescription:
+  "طوّرت نظامًا لدعم القرار السريري يستخدم تعلّم الآلة لتصنيف مخاطر المرضى، ونموذج Prophet للتنبؤ بالاتجاهات المستقبلية، ولوحات Streamlit التفاعلية لعرض المؤشرات الرئيسية.",
     meetingsCategory: "03 / تطوير الويب",
     meetingsDescription:
-      "تطبيق لإدارة الاجتماعات وتنظيم الجداول والموظفين والمشاركين من خلال نظام مركزي.",
-
+  "طوّرت نظام ويب لإدارة الاجتماعات باستخدام ASP.NET MVC وSQL Server لتنظيم الاجتماعات وإدارة المشاركين وتسهيل جدولة المواعيد.",
     taskCategory: "04 / تطوير الويب",
-    taskDescription:
-      "تطبيق ويب لإنشاء المهام وتنظيمها ومتابعتها، مع إدارة الحالات والأولويات.",
-
+   taskDescription:
+  "طوّرت تطبيق ويب لإدارة المهام باستخدام ASP.NET Core MVC وEntity Framework Core، يتيح إنشاء المهام وتنظيمها وتتبع أولوياتها وحالاتها وإدارة مواعيدها النهائية.",
     comingTitle: "مشاريع جديدة قيد التطوير",
     comingDescription: "أتعلم باستمرار، وأواصل البناء.",
 
