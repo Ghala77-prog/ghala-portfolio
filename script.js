@@ -9,7 +9,7 @@ const translations = {
     navProjects: "Projects",
     navExperience: "Experience",
     navContact: "Contact",
-    navResume: "Resume ↗",
+    navResume: "Resume ↗︎",
 
     heroEyebrow: "PORTFOLIO / 2026",
     heroName: "Ghala Alharbi",
@@ -84,7 +84,7 @@ aboutP2: "",
     navProjects: "المشاريع",
     navExperience: "الخبرة",
     navContact: "التواصل",
-    navResume: "السيرة الذاتية ↗",
+    navResume: "السيرة الذاتية ↗︎",
 
     heroEyebrow: "معرض الأعمال / ٢٠٢٦",
     heroName: "غلا الحربي",
