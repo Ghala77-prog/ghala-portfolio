@@ -1466,3 +1466,11 @@ html[dir="rtl"] .project-card .project-visual > .visual-label {
   opacity: 0.65;
   font-size: 0.95rem;
 }
+.coming-soon .icon,
+.experience-note .icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: #c6a58f;
+  display: inline-block;
+}
